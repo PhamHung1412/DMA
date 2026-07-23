@@ -1,0 +1,205 @@
+!SESSION 2026-05-22 11:28:13.689 -----------------------------------------------
+eclipse.buildId=M20120208-0800
+java.version=1.6.0_23
+java.vendor=Sun Microsystems Inc.
+BootLoader constants: OS=win32, ARCH=x86, WS=win32, NL=en_US
+Framework arguments:  -product org.eclipse.epp.package.cpp.product -perspective com.altera.sbtgui.ui.cPerspective
+Command-line arguments:  -os win32 -ws win32 -arch x86 -product org.eclipse.epp.package.cpp.product -perspective com.altera.sbtgui.ui.cPerspective
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-05-22 11:29:29.686
+!MESSAGE Indexed 'DMA_bsp' (77 sources, 119 headers) in 2.36 sec: 4,251 declarations; 5,448 references; 0 unresolved inclusions; 3 syntax errors; 18 unresolved names (0.19%)
+
+!ENTRY org.eclipse.cdt.core 1 0 2026-05-22 11:29:29.846
+!MESSAGE Indexed 'DMA' (1 sources, 59 headers) in 0.16 sec: 2,273 declarations; 2,250 references; 1 unresolved inclusions; 2 syntax errors; 7 unresolved names (0.15%)
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-05-22 11:37:58.092
+!MESSAGE Executing: [D:/uit/tklls/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-05-22 11:38:01.072
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --stop] return code: 4, 'other error'
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-05-22 11:38:01.121
+!MESSAGE Executing: [D:/uit/tklls/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go /cygdrive/d/UIT/HDL/Lab3/Lab3/DMAFinal/DMAFinal/software/DMA/DMA.elf]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-05-22 11:38:04.466
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --go, /cygdrive/d/UIT/HDL/Lab3/Lab3/DMAFinal/DMAFinal/software/DMA/DMA.elf] return code: 4, 'other error'
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-05-22 11:38:04.468
+!MESSAGE Downloading ELF Process failed
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-05-22 11:38:16.207
+!MESSAGE Executing: [D:/uit/tklls/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-05-22 11:38:18.963
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --stop] return code: 4, 'other error'
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-05-22 11:38:18.996
+!MESSAGE Executing: [D:/uit/tklls/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go /cygdrive/d/UIT/HDL/Lab3/Lab3/DMAFinal/DMAFinal/software/DMA/DMA.elf]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-05-22 11:38:22.132
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --go, /cygdrive/d/UIT/HDL/Lab3/Lab3/DMAFinal/DMAFinal/software/DMA/DMA.elf] return code: 4, 'other error'
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-05-22 11:38:22.132
+!MESSAGE Downloading ELF Process failed
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-05-22 11:38:39.533
+!MESSAGE Executing: [D:/uit/tklls/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-05-22 11:38:42.334
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --stop, --accept-bad-sysid] return code: 4, 'other error'
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-05-22 11:38:42.382
+!MESSAGE Executing: [D:/uit/tklls/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid /cygdrive/d/UIT/HDL/Lab3/Lab3/DMAFinal/DMAFinal/software/DMA/DMA.elf]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-05-22 11:38:45.623
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --go, --accept-bad-sysid, /cygdrive/d/UIT/HDL/Lab3/Lab3/DMAFinal/DMAFinal/software/DMA/DMA.elf] return code: 4, 'other error'
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-05-22 11:38:45.626
+!MESSAGE Downloading ELF Process failed
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-05-22 11:39:03.590
+!MESSAGE Executing: [D:/uit/tklls/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-05-22 11:39:06.407
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --stop] return code: 4, 'other error'
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-05-22 11:39:06.550
+!MESSAGE Executing: [D:/uit/tklls/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go /cygdrive/d/UIT/HDL/Lab3/Lab3/DMAFinal/DMAFinal/software/DMA/DMA.elf]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-05-22 11:39:09.127
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --go, /cygdrive/d/UIT/HDL/Lab3/Lab3/DMAFinal/DMAFinal/software/DMA/DMA.elf] return code: 2, no processors found
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-05-22 11:39:09.128
+!MESSAGE Downloading ELF Process failed
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-05-22 11:40:15.700
+!MESSAGE Executing: [D:/uit/tklls/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-05-22 11:40:18.526
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --stop] return code: 4, 'other error'
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-05-22 11:40:18.539
+!MESSAGE Executing: [D:/uit/tklls/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go /cygdrive/d/UIT/HDL/Lab3/Lab3/DMAFinal/DMAFinal/software/DMA/DMA.elf]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-05-22 11:40:21.882
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --go, /cygdrive/d/UIT/HDL/Lab3/Lab3/DMAFinal/DMAFinal/software/DMA/DMA.elf] return code: 4, 'other error'
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-05-22 11:40:21.882
+!MESSAGE Downloading ELF Process failed
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-05-22 12:05:45.692
+!MESSAGE Executing: [D:/uit/tklls/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-05-22 12:05:48.557
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --stop] return code: 4, 'other error'
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-05-22 12:05:48.596
+!MESSAGE Executing: [D:/uit/tklls/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go /cygdrive/d/UIT/HDL/Lab3/Lab3/DMAFinal/DMAFinal/software/DMA/DMA.elf]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-05-22 12:05:51.979
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --go, /cygdrive/d/UIT/HDL/Lab3/Lab3/DMAFinal/DMAFinal/software/DMA/DMA.elf] return code: 4, 'other error'
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-05-22 12:05:51.979
+!MESSAGE Downloading ELF Process failed
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-05-22 12:06:53.135
+!MESSAGE Executing: [D:/uit/tklls/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-05-22 12:06:55.981
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --stop] return code: 4, 'other error'
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-05-22 12:06:56.013
+!MESSAGE Executing: [D:/uit/tklls/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-05-22 12:06:58.886
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --go] return code: 4, 'other error'
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-05-22 12:06:58.886
+!MESSAGE Downloading ELF Process failed
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-05-22 12:17:38.488
+!MESSAGE Executing: [D:/uit/tklls/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-05-22 12:17:40.304
+!MESSAGE Executing: [D:/uit/tklls/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go /cygdrive/d/UIT/HDL/Lab3/Lab3/DMAFinal/DMAFinal/software/DMA/DMA.elf]
+!SESSION 2026-05-22 13:17:08.724 -----------------------------------------------
+eclipse.buildId=M20120208-0800
+java.version=1.6.0_23
+java.vendor=Sun Microsystems Inc.
+BootLoader constants: OS=win32, ARCH=x86, WS=win32, NL=en_US
+Framework arguments:  -product org.eclipse.epp.package.cpp.product -perspective com.altera.sbtgui.ui.cPerspective
+Command-line arguments:  -os win32 -ws win32 -arch x86 -product org.eclipse.epp.package.cpp.product -perspective com.altera.sbtgui.ui.cPerspective
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-05-22 13:17:24.807
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-05-22 13:35:17.531
+!MESSAGE Executing: [D:/uit/tklls/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=Not Found]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-05-22 13:35:20.133
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --stop, --accept-bad-sysid, --sidp=Not Found] return code: 8
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-05-22 13:35:20.146
+!MESSAGE Executing: [D:/uit/tklls/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid /cygdrive/d/UIT/HDL/Lab3/Lab3/DMAFinal/DMAFinal/software/DMA/DMA.elf]
+!SESSION 2026-05-22 14:04:34.468 -----------------------------------------------
+eclipse.buildId=M20120208-0800
+java.version=1.6.0_23
+java.vendor=Sun Microsystems Inc.
+BootLoader constants: OS=win32, ARCH=x86, WS=win32, NL=en_US
+Framework arguments:  -product org.eclipse.epp.package.cpp.product -perspective com.altera.sbtgui.ui.cPerspective
+Command-line arguments:  -os win32 -ws win32 -arch x86 -product org.eclipse.epp.package.cpp.product -perspective com.altera.sbtgui.ui.cPerspective
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-05-22 14:04:40.985
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-05-22 14:08:20.052
+!MESSAGE Executing: [D:/uit/tklls/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=Not Found]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-05-22 14:08:22.575
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --stop, --accept-bad-sysid, --sidp=Not Found] return code: 8
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-05-22 14:08:22.590
+!MESSAGE Executing: [D:/uit/tklls/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid /cygdrive/d/UIT/HDL/Lab3/Lab3/DMAFinal/DMAFinal/software/DMA/DMA.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-05-22 14:11:50.988
+!MESSAGE Terminated Launch with connection: 10USB-Blaster on localhost [USB-0]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-05-22 14:11:51.350
+!MESSAGE Executing: [D:/uit/tklls/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=Not Found]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-05-22 14:11:53.461
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --stop, --accept-bad-sysid, --sidp=Not Found] return code: 8
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-05-22 14:11:53.468
+!MESSAGE Executing: [D:/uit/tklls/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid /cygdrive/d/UIT/HDL/Lab3/Lab3/DMAFinal/DMAFinal/software/DMA/DMA.elf]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-05-22 14:13:13.137
+!MESSAGE Terminated Launch with connection: 10USB-Blaster on localhost [USB-0]
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-05-22 14:13:13.458
+!MESSAGE Executing: [D:/uit/tklls/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=Not Found]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-05-22 14:13:15.613
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --stop, --accept-bad-sysid, --sidp=Not Found] return code: 8
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-05-22 14:13:15.627
+!MESSAGE Executing: [D:/uit/tklls/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid /cygdrive/d/UIT/HDL/Lab3/Lab3/DMAFinal/DMAFinal/software/DMA/DMA.elf]
+!SESSION 2026-05-22 14:15:05.450 -----------------------------------------------
+eclipse.buildId=M20120208-0800
+java.version=1.6.0_23
+java.vendor=Sun Microsystems Inc.
+BootLoader constants: OS=win32, ARCH=x86, WS=win32, NL=en_US
+Framework arguments:  -product org.eclipse.epp.package.cpp.product -perspective com.altera.sbtgui.ui.cPerspective
+Command-line arguments:  -os win32 -ws win32 -arch x86 -product org.eclipse.epp.package.cpp.product -perspective com.altera.sbtgui.ui.cPerspective
+
+!ENTRY org.eclipse.core.resources 2 10035 2026-05-22 14:15:09.084
+!MESSAGE The workspace exited with unsaved changes in the previous session; refreshing workspace to recover changes.
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-05-22 14:15:42.542
+!MESSAGE Executing: [D:/uit/tklls/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --stop --accept-bad-sysid --sidp=Not Found]
+
+!ENTRY com.altera.sbtgui.launch 4 0 2026-05-22 14:15:45.371
+!MESSAGE Failed Executing: [nios2-download, '--cable=USB-Blaster on localhost [USB-0]', --device=1, --instance=0, --stop, --accept-bad-sysid, --sidp=Not Found] return code: 8
+
+!ENTRY com.altera.sbtgui.launch 1 0 2026-05-22 14:15:45.386
+!MESSAGE Executing: [D:/uit/tklls/quartus\bin\cygwin\bin\bash.exe, -c, nios2-download '--cable=USB-Blaster on localhost [USB-0]' --device=1 --instance=0 --go --accept-bad-sysid /cygdrive/d/UIT/HDL/Lab3/Lab3/DMAFinal/DMAFinal/software/DMA/DMA.elf]

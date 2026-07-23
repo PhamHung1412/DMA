@@ -1,0 +1,978 @@
+Archive member included because of file (symbol)
+
+d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o)
+                              obj/default/hello_world.o (printf)
+d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+                              d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o) (___vfprintf_internal_r)
+d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o)
+                              d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o) (__sfvwrite_small_dev)
+d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+                              d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o) (_impure_ptr)
+d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+                              d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o) (strlen)
+d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o)
+                              d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o) (_write_r)
+d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+                              d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o) (errno)
+d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a(lib2-divmod.o)
+                              d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o) (__udivsi3)
+d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a(lib2-mul.o)
+                              d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o) (__mulsi3)
+../DMA_bsp/\libhal_bsp.a(alt_load.o)
+                              ../DMA_bsp//obj/HAL/src/crt0.o (alt_load)
+../DMA_bsp/\libhal_bsp.a(alt_main.o)
+                              ../DMA_bsp//obj/HAL/src/crt0.o (alt_main)
+../DMA_bsp/\libhal_bsp.a(alt_write.o)
+                              d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o) (write)
+../DMA_bsp/\libhal_bsp.a(alt_sys_init.o)
+                              ../DMA_bsp/\libhal_bsp.a(alt_main.o) (alt_irq_init)
+../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+                              ../DMA_bsp/\libhal_bsp.a(alt_sys_init.o) (altera_avalon_jtag_uart_read_fd)
+../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+                              ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o) (altera_avalon_jtag_uart_read)
+../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+                              ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o) (altera_avalon_jtag_uart_write)
+../DMA_bsp/\libhal_bsp.a(alt_close.o)
+                              ../DMA_bsp/\libhal_bsp.a(alt_main.o) (close)
+../DMA_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+                              ../DMA_bsp/\libhal_bsp.a(alt_load.o) (alt_dcache_flush_all)
+../DMA_bsp/\libhal_bsp.a(alt_dev.o)
+                              ../DMA_bsp/\libhal_bsp.a(alt_sys_init.o) (alt_dev_list)
+../DMA_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+                              ../DMA_bsp/\libhal_bsp.a(alt_sys_init.o) (alt_dev_llist_insert)
+../DMA_bsp/\libhal_bsp.a(alt_do_ctors.o)
+                              ../DMA_bsp/\libhal_bsp.a(alt_main.o) (_do_ctors)
+../DMA_bsp/\libhal_bsp.a(alt_do_dtors.o)
+                              ../DMA_bsp/\libhal_bsp.a(alt_main.o) (_do_dtors)
+../DMA_bsp/\libhal_bsp.a(alt_errno.o)
+                              ../DMA_bsp/\libhal_bsp.a(alt_write.o) (alt_errno)
+../DMA_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+                              ../DMA_bsp/\libhal_bsp.a(alt_load.o) (alt_icache_flush_all)
+../DMA_bsp/\libhal_bsp.a(alt_io_redirect.o)
+                              ../DMA_bsp/\libhal_bsp.a(alt_main.o) (alt_io_redirect)
+../DMA_bsp/\libhal_bsp.a(alt_open.o)
+                              ../DMA_bsp/\libhal_bsp.a(alt_io_redirect.o) (open)
+../DMA_bsp/\libhal_bsp.a(alt_release_fd.o)
+                              ../DMA_bsp/\libhal_bsp.a(alt_close.o) (alt_release_fd)
+../DMA_bsp/\libhal_bsp.a(altera_nios2_qsys_irq.o)
+                              ../DMA_bsp/\libhal_bsp.a(alt_sys_init.o) (altera_nios2_qsys_irq_init)
+../DMA_bsp/\libhal_bsp.a(alt_find_dev.o)
+                              ../DMA_bsp/\libhal_bsp.a(alt_open.o) (alt_find_dev)
+../DMA_bsp/\libhal_bsp.a(alt_find_file.o)
+                              ../DMA_bsp/\libhal_bsp.a(alt_open.o) (alt_find_file)
+../DMA_bsp/\libhal_bsp.a(alt_get_fd.o)
+                              ../DMA_bsp/\libhal_bsp.a(alt_open.o) (alt_get_fd)
+d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+                              ../DMA_bsp/\libhal_bsp.a(alt_main.o) (atexit)
+d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o)
+                              ../DMA_bsp/\libhal_bsp.a(alt_main.o) (exit)
+d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+                              ../DMA_bsp/\libhal_bsp.a(alt_find_dev.o) (memcmp)
+d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__atexit.o)
+                              d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o) (__register_exitproc)
+d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)
+                              d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o) (__call_exitprocs)
+../DMA_bsp/\libhal_bsp.a(alt_exit.o)
+                              d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o) (_exit)
+
+Allocating common symbols
+Common symbol       size              file
+
+errno               0x4               d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+_atexit0            0x8c              d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+reset            0x00010000         0x00000020
+onchip_memory2_0 0x00010020         0x00009c20
+onchip_memory2_1 0x00021000         0x00001000
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD ../DMA_bsp//obj/HAL/src/crt0.o
+LOAD obj/default/hello_world.o
+LOAD d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libstdc++.a
+LOAD d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libm.a
+LOAD d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a
+START GROUP
+LOAD d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a
+LOAD d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a
+LOAD ../DMA_bsp/\libhal_bsp.a
+END GROUP
+LOAD d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a
+                0x00010000                __alt_mem_onchip_memory2_0 = 0x10000
+                0x00021000                __alt_mem_onchip_memory2_1 = 0x21000
+
+.entry          0x00010000       0x20
+ *(.entry)
+ .entry         0x00010000       0x20 ../DMA_bsp//obj/HAL/src/crt0.o
+                0x00010000                __reset
+
+.exceptions     0x00010020        0x0
+                0x00010020                PROVIDE (__ram_exceptions_start, ABSOLUTE (.))
+                0x00010020                . = ALIGN (0x20)
+ *(.irq)
+ *(.exceptions.entry.label)
+ *(.exceptions.entry.user)
+ *(.exceptions.entry)
+ *(.exceptions.irqtest.user)
+ *(.exceptions.irqtest)
+ *(.exceptions.irqhandler.user)
+ *(.exceptions.irqhandler)
+ *(.exceptions.irqreturn.user)
+ *(.exceptions.irqreturn)
+ *(.exceptions.notirq.label)
+ *(.exceptions.notirq.user)
+ *(.exceptions.notirq)
+ *(.exceptions.soft.user)
+ *(.exceptions.soft)
+ *(.exceptions.unknown.user)
+ *(.exceptions.unknown)
+ *(.exceptions.exit.label)
+ *(.exceptions.exit.user)
+ *(.exceptions.exit)
+ *(.exceptions)
+                0x00010020                PROVIDE (__ram_exceptions_end, ABSOLUTE (.))
+                0x00010020                PROVIDE (__flash_exceptions_start, LOADADDR (.exceptions))
+
+.text           0x00010020     0x20cc
+                0x00010020                PROVIDE (stext, ABSOLUTE (.))
+ *(.interp)
+ *(.hash)
+ *(.dynsym)
+ *(.dynstr)
+ *(.gnu.version)
+ *(.gnu.version_d)
+ *(.gnu.version_r)
+ *(.rel.init)
+ *(.rela.init)
+ *(.rel.text .rel.text.* .rel.gnu.linkonce.t.*)
+ *(.rela.text .rela.text.* .rela.gnu.linkonce.t.*)
+ *(.rel.fini)
+ *(.rela.fini)
+ *(.rel.rodata .rel.rodata.* .rel.gnu.linkonce.r.*)
+ *(.rela.rodata .rela.rodata.* .rela.gnu.linkonce.r.*)
+ *(.rel.data .rel.data.* .rel.gnu.linkonce.d.*)
+ *(.rela.data .rela.data.* .rela.gnu.linkonce.d.*)
+ *(.rel.tdata .rel.tdata.* .rel.gnu.linkonce.td.*)
+ *(.rela.tdata .rela.tdata.* .rela.gnu.linkonce.td.*)
+ *(.rel.tbss .rel.tbss.* .rel.gnu.linkonce.tb.*)
+ *(.rela.tbss .rela.tbss.* .rela.gnu.linkonce.tb.*)
+ *(.rel.ctors)
+ *(.rela.ctors)
+ *(.rel.dtors)
+ *(.rela.dtors)
+ *(.rel.got)
+ *(.rela.got)
+ *(.rel.sdata .rel.sdata.* .rel.gnu.linkonce.s.*)
+ *(.rela.sdata .rela.sdata.* .rela.gnu.linkonce.s.*)
+ *(.rel.sbss .rel.sbss.* .rel.gnu.linkonce.sb.*)
+ *(.rela.sbss .rela.sbss.* .rela.gnu.linkonce.sb.*)
+ *(.rel.sdata2 .rel.sdata2.* .rel.gnu.linkonce.s2.*)
+ *(.rela.sdata2 .rela.sdata2.* .rela.gnu.linkonce.s2.*)
+ *(.rel.sbss2 .rel.sbss2.* .rel.gnu.linkonce.sb2.*)
+ *(.rela.sbss2 .rela.sbss2.* .rela.gnu.linkonce.sb2.*)
+ *(.rel.bss .rel.bss.* .rel.gnu.linkonce.b.*)
+ *(.rela.bss .rela.bss.* .rela.gnu.linkonce.b.*)
+ *(.rel.plt)
+ *(.rela.plt)
+ *(.rel.dyn)
+ *(.init)
+ *(.plt)
+ *(.text .stub .text.* .gnu.linkonce.t.*)
+ .text          0x00010020       0x3c ../DMA_bsp//obj/HAL/src/crt0.o
+                0x00010020                _start
+ .text          0x0001005c      0x120 obj/default/hello_world.o
+                0x0001005c                handlerStatus
+                0x000100cc                main
+ .text          0x0001017c       0x98 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o)
+                0x0001017c                printf
+                0x000101d0                _printf_r
+ .text          0x00010214      0x740 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+                0x00010294                ___vfprintf_internal_r
+                0x00010930                __vfprintf_internal
+ .text          0x00010954       0xbc d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o)
+                0x00010954                __sfvwrite_small_dev
+ .text          0x00010a10        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+ .text          0x00010a10       0x20 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+                0x00010a10                strlen
+ .text          0x00010a30       0x78 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o)
+                0x00010a30                _write_r
+ .text          0x00010aa8        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+ .text          0x00010aa8      0x14c d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a(lib2-divmod.o)
+                0x00010b24                __divsi3
+                0x00010b84                __modsi3
+                0x00010be4                __udivsi3
+                0x00010bec                __umodsi3
+ .text          0x00010bf4       0x38 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a(lib2-mul.o)
+                0x00010bf4                __mulsi3
+ .text          0x00010c2c       0xec ../DMA_bsp/\libhal_bsp.a(alt_load.o)
+                0x00010c2c                alt_load
+ .text          0x00010d18       0x6c ../DMA_bsp/\libhal_bsp.a(alt_main.o)
+                0x00010d18                alt_main
+ .text          0x00010d84      0x184 ../DMA_bsp/\libhal_bsp.a(alt_write.o)
+                0x00010d84                write
+ .text          0x00010f08       0x9c ../DMA_bsp/\libhal_bsp.a(alt_sys_init.o)
+                0x00010f08                alt_irq_init
+                0x00010f3c                alt_sys_init
+ .text          0x00010fa4       0xb0 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+                0x00010fa4                altera_avalon_jtag_uart_read_fd
+                0x00010ffc                altera_avalon_jtag_uart_write_fd
+ .text          0x00011054      0x104 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+                0x00011054                altera_avalon_jtag_uart_read
+ .text          0x00011158       0xa4 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+                0x00011158                altera_avalon_jtag_uart_write
+ .text          0x000111fc      0x160 ../DMA_bsp/\libhal_bsp.a(alt_close.o)
+                0x000111fc                close
+ .text          0x0001135c       0x1c ../DMA_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+                0x0001135c                alt_dcache_flush_all
+ .text          0x00011378       0x2c ../DMA_bsp/\libhal_bsp.a(alt_dev.o)
+ .text          0x000113a4      0x114 ../DMA_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+                0x000113a4                alt_dev_llist_insert
+ .text          0x000114b8       0x64 ../DMA_bsp/\libhal_bsp.a(alt_do_ctors.o)
+                0x000114b8                _do_ctors
+ .text          0x0001151c       0x64 ../DMA_bsp/\libhal_bsp.a(alt_do_dtors.o)
+                0x0001151c                _do_dtors
+ .text          0x00011580        0x0 ../DMA_bsp/\libhal_bsp.a(alt_errno.o)
+ .text          0x00011580       0x1c ../DMA_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+                0x00011580                alt_icache_flush_all
+ .text          0x0001159c      0x150 ../DMA_bsp/\libhal_bsp.a(alt_io_redirect.o)
+                0x00011674                alt_io_redirect
+ .text          0x000116ec      0x2e4 ../DMA_bsp/\libhal_bsp.a(alt_open.o)
+                0x000117e4                open
+ .text          0x000119d0       0x78 ../DMA_bsp/\libhal_bsp.a(alt_release_fd.o)
+                0x000119d0                alt_release_fd
+ .text          0x00011a48       0x20 ../DMA_bsp/\libhal_bsp.a(altera_nios2_qsys_irq.o)
+                0x00011a48                altera_nios2_qsys_irq_init
+ .text          0x00011a68       0x94 ../DMA_bsp/\libhal_bsp.a(alt_find_dev.o)
+                0x00011a68                alt_find_dev
+ .text          0x00011afc      0x120 ../DMA_bsp/\libhal_bsp.a(alt_find_file.o)
+                0x00011afc                alt_find_file
+ .text          0x00011c1c       0xd0 ../DMA_bsp/\libhal_bsp.a(alt_get_fd.o)
+                0x00011c1c                alt_get_fd
+ .text          0x00011cec       0x14 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+                0x00011cec                atexit
+ .text          0x00011d00       0x20 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o)
+                0x00011d00                exit
+ .text          0x00011d20       0x3c d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+                0x00011d20                memcmp
+ .text          0x00011d5c      0x16c d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__atexit.o)
+                0x00011d5c                __register_exitproc
+ .text          0x00011ec8      0x1c0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)
+                0x00011ecc                __call_exitprocs
+ .text          0x00012088       0x60 ../DMA_bsp/\libhal_bsp.a(alt_exit.o)
+                0x000120c8                _exit
+ *(.gnu.warning.*)
+ *(.fini)
+                0x000120e8                PROVIDE (__etext, ABSOLUTE (.))
+                0x000120e8                PROVIDE (_etext, ABSOLUTE (.))
+                0x000120e8                PROVIDE (etext, ABSOLUTE (.))
+ *(.eh_frame_hdr)
+                0x000120e8                . = ALIGN (0x4)
+                0x000120e8                PROVIDE (__preinit_array_start, ABSOLUTE (.))
+ *(.preinit_array)
+                0x000120e8                PROVIDE (__preinit_array_end, ABSOLUTE (.))
+                0x000120e8                PROVIDE (__init_array_start, ABSOLUTE (.))
+ *(.init_array)
+                0x000120e8                PROVIDE (__init_array_end, ABSOLUTE (.))
+                0x000120e8                PROVIDE (__fini_array_start, ABSOLUTE (.))
+ *(.fini_array)
+                0x000120e8                PROVIDE (__fini_array_end, ABSOLUTE (.))
+ *(.eh_frame)
+ *(.gcc_except_table)
+ *(.dynamic)
+                0x000120e8                PROVIDE (__CTOR_LIST__, ABSOLUTE (.))
+ *(.ctors)
+ *(SORT(.ctors.*))
+ .ctors.65535   0x000120e8        0x4 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)
+                0x000120ec                PROVIDE (__CTOR_END__, ABSOLUTE (.))
+                0x000120ec                PROVIDE (__DTOR_LIST__, ABSOLUTE (.))
+ *(.dtors)
+ *(SORT(.dtors.*))
+                0x000120ec                PROVIDE (__DTOR_END__, ABSOLUTE (.))
+ *(.jcr)
+                0x000120ec                . = ALIGN (0x4)
+
+.rodata         0x000120ec       0x44
+                0x000120ec                PROVIDE (__ram_rodata_start, ABSOLUTE (.))
+                0x000120ec                . = ALIGN (0x4)
+ *(.rodata .rodata.* .gnu.linkonce.r.*)
+ .rodata        0x000120ec       0x10 obj/default/hello_world.o
+ .rodata        0x000120fc       0x14 ../DMA_bsp/\libhal_bsp.a(alt_main.o)
+ .rodata        0x00012110       0x14 ../DMA_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .rodata        0x00012124        0xc ../DMA_bsp/\libhal_bsp.a(alt_dev.o)
+ *(.rodata1)
+                0x00012130                . = ALIGN (0x4)
+                0x00012130                PROVIDE (__ram_rodata_end, ABSOLUTE (.))
+                0x000120ec                PROVIDE (__flash_rodata_start, LOADADDR (.rodata))
+
+.rwdata         0x00012130      0x308 load address 0x00012438
+                0x00012130                PROVIDE (__ram_rwdata_start, ABSOLUTE (.))
+                0x00012130                . = ALIGN (0x4)
+ *(.got.plt)
+ *(.got)
+ *(.data1)
+ *(.data .data.* .gnu.linkonce.d.*)
+ .data          0x00012130        0x0 ../DMA_bsp//obj/HAL/src/crt0.o
+ .data          0x00012130       0x20 obj/default/hello_world.o
+                0x00012130                pdata0
+ .data          0x00012150        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o)
+ .data          0x00012150        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+ .data          0x00012150        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o)
+ .data          0x00012150       0xe0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+ .data          0x00012230        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .data          0x00012230        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o)
+ .data          0x00012230        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+ .data          0x00012230        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .data          0x00012230        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .data          0x00012230        0x0 ../DMA_bsp/\libhal_bsp.a(alt_load.o)
+ .data          0x00012230        0x0 ../DMA_bsp/\libhal_bsp.a(alt_main.o)
+ .data          0x00012230        0x0 ../DMA_bsp/\libhal_bsp.a(alt_write.o)
+ .data          0x00012230       0x2c ../DMA_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .data          0x0001225c        0x0 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .data          0x0001225c        0x0 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .data          0x0001225c        0x0 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .data          0x0001225c        0x0 ../DMA_bsp/\libhal_bsp.a(alt_close.o)
+ .data          0x0001225c        0x0 ../DMA_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .data          0x0001225c      0x1a8 ../DMA_bsp/\libhal_bsp.a(alt_dev.o)
+                0x0001225c                alt_dev_null
+                0x00012284                alt_fd_list
+ .data          0x00012404        0x0 ../DMA_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .data          0x00012404        0x0 ../DMA_bsp/\libhal_bsp.a(alt_do_ctors.o)
+ .data          0x00012404        0x0 ../DMA_bsp/\libhal_bsp.a(alt_do_dtors.o)
+ .data          0x00012404        0x0 ../DMA_bsp/\libhal_bsp.a(alt_errno.o)
+ .data          0x00012404        0x0 ../DMA_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .data          0x00012404        0x0 ../DMA_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .data          0x00012404        0x0 ../DMA_bsp/\libhal_bsp.a(alt_open.o)
+ .data          0x00012404        0x0 ../DMA_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .data          0x00012404        0x0 ../DMA_bsp/\libhal_bsp.a(altera_nios2_qsys_irq.o)
+ .data          0x00012404        0x0 ../DMA_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .data          0x00012404        0x0 ../DMA_bsp/\libhal_bsp.a(alt_find_file.o)
+ .data          0x00012404        0x0 ../DMA_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .data          0x00012404        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+ .data          0x00012404        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o)
+ .data          0x00012404        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+ .data          0x00012404        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__atexit.o)
+ .data          0x00012404        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)
+ .data          0x00012404        0x0 ../DMA_bsp/\libhal_bsp.a(alt_exit.o)
+                0x0001a404                _gp = ABSOLUTE ((. + 0x8000))
+                0x0001a404                PROVIDE (gp, _gp)
+ *(.rwdata .rwdata.*)
+ *(.sdata .sdata.* .gnu.linkonce.s.*)
+ .sdata         0x00012404       0x14 obj/default/hello_world.o
+                0x00012404                length
+                0x00012408                control
+                0x0001240c                readLength
+                0x00012410                enable
+                0x00012414                pdata1
+ .sdata         0x00012418        0x8 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+                0x00012418                _impure_ptr
+                0x0001241c                _global_impure_ptr
+ .sdata         0x00012420       0x14 ../DMA_bsp/\libhal_bsp.a(alt_dev.o)
+                0x00012420                alt_fs_list
+                0x00012428                alt_dev_list
+                0x00012430                alt_max_fd
+ .sdata         0x00012434        0x4 ../DMA_bsp/\libhal_bsp.a(alt_errno.o)
+                0x00012434                alt_errno
+ *(.sdata2 .sdata2.* .gnu.linkonce.s2.*)
+                0x00012438                . = ALIGN (0x4)
+                0x00012438                _edata = ABSOLUTE (.)
+                0x00012438                PROVIDE (edata, ABSOLUTE (.))
+                0x00012438                PROVIDE (__ram_rwdata_end, ABSOLUTE (.))
+                0x00012438                PROVIDE (__flash_rwdata_start, LOADADDR (.rwdata))
+
+.bss            0x00012740       0x9c
+                0x00012740                __bss_start = ABSOLUTE (.)
+                0x00012740                PROVIDE (__sbss_start, ABSOLUTE (.))
+                0x00012740                PROVIDE (___sbss_start, ABSOLUTE (.))
+ *(.dynsbss)
+ *(.sbss .sbss.* .gnu.linkonce.sb.*)
+ .sbss          0x00012740        0x4 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+                0x00012740                errno
+ .sbss          0x00012744        0xc ../DMA_bsp/\libhal_bsp.a(alt_main.o)
+                0x00012744                alt_argc
+                0x00012748                alt_argv
+                0x0001274c                alt_envp
+ *(.sbss2 .sbss2.* .gnu.linkonce.sb2.*)
+ *(.scommon)
+                0x00012750                PROVIDE (__sbss_end, ABSOLUTE (.))
+                0x00012750                PROVIDE (___sbss_end, ABSOLUTE (.))
+ *(.dynbss)
+ *(.bss .bss.* .gnu.linkonce.b.*)
+ .bss           0x00012750        0x0 ../DMA_bsp//obj/HAL/src/crt0.o
+ .bss           0x00012750        0x0 obj/default/hello_world.o
+ .bss           0x00012750        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o)
+ .bss           0x00012750        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+ .bss           0x00012750        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o)
+ .bss           0x00012750        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+ .bss           0x00012750        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .bss           0x00012750        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o)
+ .bss           0x00012750        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+ .bss           0x00012750        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .bss           0x00012750        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .bss           0x00012750        0x0 ../DMA_bsp/\libhal_bsp.a(alt_load.o)
+ .bss           0x00012750        0x0 ../DMA_bsp/\libhal_bsp.a(alt_main.o)
+ .bss           0x00012750        0x0 ../DMA_bsp/\libhal_bsp.a(alt_write.o)
+ .bss           0x00012750        0x0 ../DMA_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .bss           0x00012750        0x0 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .bss           0x00012750        0x0 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .bss           0x00012750        0x0 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .bss           0x00012750        0x0 ../DMA_bsp/\libhal_bsp.a(alt_close.o)
+ .bss           0x00012750        0x0 ../DMA_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .bss           0x00012750        0x0 ../DMA_bsp/\libhal_bsp.a(alt_dev.o)
+ .bss           0x00012750        0x0 ../DMA_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .bss           0x00012750        0x0 ../DMA_bsp/\libhal_bsp.a(alt_do_ctors.o)
+ .bss           0x00012750        0x0 ../DMA_bsp/\libhal_bsp.a(alt_do_dtors.o)
+ .bss           0x00012750        0x0 ../DMA_bsp/\libhal_bsp.a(alt_errno.o)
+ .bss           0x00012750        0x0 ../DMA_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .bss           0x00012750        0x0 ../DMA_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .bss           0x00012750        0x0 ../DMA_bsp/\libhal_bsp.a(alt_open.o)
+ .bss           0x00012750        0x0 ../DMA_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .bss           0x00012750        0x0 ../DMA_bsp/\libhal_bsp.a(altera_nios2_qsys_irq.o)
+ .bss           0x00012750        0x0 ../DMA_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .bss           0x00012750        0x0 ../DMA_bsp/\libhal_bsp.a(alt_find_file.o)
+ .bss           0x00012750        0x0 ../DMA_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .bss           0x00012750        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+ .bss           0x00012750        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o)
+ .bss           0x00012750        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+ .bss           0x00012750        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__atexit.o)
+ .bss           0x00012750        0x0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)
+ .bss           0x00012750        0x0 ../DMA_bsp/\libhal_bsp.a(alt_exit.o)
+ *(COMMON)
+ COMMON         0x00012750       0x8c d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+                0x00012750                _atexit0
+                0x000127dc                . = ALIGN (0x4)
+                0x000127dc                __bss_end = ABSOLUTE (.)
+
+.onchip_memory2_0
+                0x000127dc        0x0
+                0x000127dc                PROVIDE (_alt_partition_onchip_memory2_0_start, ABSOLUTE (.))
+ *(.onchip_memory2_0. onchip_memory2_0.*)
+                0x000127dc                . = ALIGN (0x4)
+                0x000127dc                PROVIDE (_alt_partition_onchip_memory2_0_end, ABSOLUTE (.))
+                0x000127dc                _end = ABSOLUTE (.)
+                0x000127dc                end = ABSOLUTE (.)
+                0x000127dc                __alt_stack_base = ABSOLUTE (.)
+                0x000127dc                PROVIDE (_alt_partition_onchip_memory2_0_load_addr, LOADADDR (.onchip_memory2_0))
+
+.onchip_memory2_1
+                0x00021000        0x0 load address 0x000127dc
+                0x00021000                PROVIDE (_alt_partition_onchip_memory2_1_start, ABSOLUTE (.))
+ *(.onchip_memory2_1. onchip_memory2_1.*)
+                0x00021000                . = ALIGN (0x4)
+                0x00021000                PROVIDE (_alt_partition_onchip_memory2_1_end, ABSOLUTE (.))
+                0x000127dc                PROVIDE (_alt_partition_onchip_memory2_1_load_addr, LOADADDR (.onchip_memory2_1))
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x00000000       0x26
+ *(.comment)
+ .comment       0x00000000       0x26 obj/default/hello_world.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000000       0x27 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o)
+ .comment       0x00000000       0x27 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+ .comment       0x00000000       0x27 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o)
+ .comment       0x00000000       0x27 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+ .comment       0x00000000       0x27 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .comment       0x00000000       0x27 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o)
+ .comment       0x00000000       0x27 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+ .comment       0x00000000       0x27 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .comment       0x00000000       0x27 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .comment       0x00000000       0x27 ../DMA_bsp/\libhal_bsp.a(alt_load.o)
+ .comment       0x00000000       0x27 ../DMA_bsp/\libhal_bsp.a(alt_main.o)
+ .comment       0x00000000       0x27 ../DMA_bsp/\libhal_bsp.a(alt_write.o)
+ .comment       0x00000000       0x27 ../DMA_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .comment       0x00000000       0x27 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .comment       0x00000000       0x27 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .comment       0x00000000       0x27 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .comment       0x00000000       0x27 ../DMA_bsp/\libhal_bsp.a(alt_close.o)
+ .comment       0x00000000       0x27 ../DMA_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .comment       0x00000000       0x27 ../DMA_bsp/\libhal_bsp.a(alt_dev.o)
+ .comment       0x00000000       0x27 ../DMA_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .comment       0x00000000       0x27 ../DMA_bsp/\libhal_bsp.a(alt_do_ctors.o)
+ .comment       0x00000000       0x27 ../DMA_bsp/\libhal_bsp.a(alt_do_dtors.o)
+ .comment       0x00000000       0x27 ../DMA_bsp/\libhal_bsp.a(alt_errno.o)
+ .comment       0x00000000       0x27 ../DMA_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .comment       0x00000000       0x27 ../DMA_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .comment       0x00000000       0x27 ../DMA_bsp/\libhal_bsp.a(alt_open.o)
+ .comment       0x00000000       0x27 ../DMA_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .comment       0x00000000       0x27 ../DMA_bsp/\libhal_bsp.a(altera_nios2_qsys_irq.o)
+ .comment       0x00000000       0x27 ../DMA_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .comment       0x00000000       0x27 ../DMA_bsp/\libhal_bsp.a(alt_find_file.o)
+ .comment       0x00000000       0x27 ../DMA_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .comment       0x00000000       0x27 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+ .comment       0x00000000       0x27 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o)
+ .comment       0x00000000       0x27 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+ .comment       0x00000000       0x27 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__atexit.o)
+ .comment       0x00000000       0x27 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)
+ .comment       0x00000000       0x27 ../DMA_bsp/\libhal_bsp.a(alt_exit.o)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x00000000      0x488
+ *(.debug_aranges)
+ .debug_aranges
+                0x00000000       0x28 ../DMA_bsp//obj/HAL/src/crt0.o
+ .debug_aranges
+                0x00000028       0x20 obj/default/hello_world.o
+ .debug_aranges
+                0x00000048       0x20 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o)
+ .debug_aranges
+                0x00000068       0x20 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+ .debug_aranges
+                0x00000088       0x20 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o)
+ .debug_aranges
+                0x000000a8       0x20 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .debug_aranges
+                0x000000c8       0x20 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o)
+ .debug_aranges
+                0x000000e8       0x20 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .debug_aranges
+                0x00000108       0x20 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .debug_aranges
+                0x00000128       0x20 ../DMA_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_aranges
+                0x00000148       0x20 ../DMA_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_aranges
+                0x00000168       0x20 ../DMA_bsp/\libhal_bsp.a(alt_write.o)
+ .debug_aranges
+                0x00000188       0x20 ../DMA_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_aranges
+                0x000001a8       0x20 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .debug_aranges
+                0x000001c8       0x20 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .debug_aranges
+                0x000001e8       0x20 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .debug_aranges
+                0x00000208       0x20 ../DMA_bsp/\libhal_bsp.a(alt_close.o)
+ .debug_aranges
+                0x00000228       0x20 ../DMA_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_aranges
+                0x00000248       0x20 ../DMA_bsp/\libhal_bsp.a(alt_dev.o)
+ .debug_aranges
+                0x00000268       0x20 ../DMA_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_aranges
+                0x00000288       0x20 ../DMA_bsp/\libhal_bsp.a(alt_do_ctors.o)
+ .debug_aranges
+                0x000002a8       0x20 ../DMA_bsp/\libhal_bsp.a(alt_do_dtors.o)
+ .debug_aranges
+                0x000002c8       0x20 ../DMA_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_aranges
+                0x000002e8       0x20 ../DMA_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .debug_aranges
+                0x00000308       0x20 ../DMA_bsp/\libhal_bsp.a(alt_open.o)
+ .debug_aranges
+                0x00000328       0x20 ../DMA_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .debug_aranges
+                0x00000348       0x20 ../DMA_bsp/\libhal_bsp.a(altera_nios2_qsys_irq.o)
+ .debug_aranges
+                0x00000368       0x20 ../DMA_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_aranges
+                0x00000388       0x20 ../DMA_bsp/\libhal_bsp.a(alt_find_file.o)
+ .debug_aranges
+                0x000003a8       0x20 ../DMA_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .debug_aranges
+                0x000003c8       0x20 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+ .debug_aranges
+                0x000003e8       0x20 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o)
+ .debug_aranges
+                0x00000408       0x20 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+ .debug_aranges
+                0x00000428       0x20 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__atexit.o)
+ .debug_aranges
+                0x00000448       0x20 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)
+ .debug_aranges
+                0x00000468       0x20 ../DMA_bsp/\libhal_bsp.a(alt_exit.o)
+
+.debug_pubnames
+                0x00000000      0x6ac
+ *(.debug_pubnames)
+ .debug_pubnames
+                0x00000000       0x74 obj/default/hello_world.o
+ .debug_pubnames
+                0x00000074       0x2b d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o)
+ .debug_pubnames
+                0x0000009f       0x45 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+ .debug_pubnames
+                0x000000e4       0x2b d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o)
+ .debug_pubnames
+                0x0000010f       0x39 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+ .debug_pubnames
+                0x00000148       0x1d d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .debug_pubnames
+                0x00000165       0x1f d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o)
+ .debug_pubnames
+                0x00000184       0x1c d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+ .debug_pubnames
+                0x000001a0       0x48 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .debug_pubnames
+                0x000001e8       0x1f d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .debug_pubnames
+                0x00000207       0x1f ../DMA_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_pubnames
+                0x00000226       0x46 ../DMA_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_pubnames
+                0x0000026c       0x1c ../DMA_bsp/\libhal_bsp.a(alt_write.o)
+ .debug_pubnames
+                0x00000288       0x34 ../DMA_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_pubnames
+                0x000002bc       0x5b ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .debug_pubnames
+                0x00000317       0x33 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .debug_pubnames
+                0x0000034a       0x34 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .debug_pubnames
+                0x0000037e       0x1c ../DMA_bsp/\libhal_bsp.a(alt_close.o)
+ .debug_pubnames
+                0x0000039a       0x2b ../DMA_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_pubnames
+                0x000003c5       0x63 ../DMA_bsp/\libhal_bsp.a(alt_dev.o)
+ .debug_pubnames
+                0x00000428       0x2b ../DMA_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_pubnames
+                0x00000453       0x20 ../DMA_bsp/\libhal_bsp.a(alt_do_ctors.o)
+ .debug_pubnames
+                0x00000473       0x20 ../DMA_bsp/\libhal_bsp.a(alt_do_dtors.o)
+ .debug_pubnames
+                0x00000493       0x20 ../DMA_bsp/\libhal_bsp.a(alt_errno.o)
+ .debug_pubnames
+                0x000004b3       0x2b ../DMA_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_pubnames
+                0x000004de       0x26 ../DMA_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .debug_pubnames
+                0x00000504       0x1b ../DMA_bsp/\libhal_bsp.a(alt_open.o)
+ .debug_pubnames
+                0x0000051f       0x25 ../DMA_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .debug_pubnames
+                0x00000544       0x31 ../DMA_bsp/\libhal_bsp.a(altera_nios2_qsys_irq.o)
+ .debug_pubnames
+                0x00000575       0x23 ../DMA_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_pubnames
+                0x00000598       0x24 ../DMA_bsp/\libhal_bsp.a(alt_find_file.o)
+ .debug_pubnames
+                0x000005bc       0x21 ../DMA_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .debug_pubnames
+                0x000005dd       0x2a d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+ .debug_pubnames
+                0x00000607       0x1b d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o)
+ .debug_pubnames
+                0x00000622       0x1d d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+ .debug_pubnames
+                0x0000063f       0x2a d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__atexit.o)
+ .debug_pubnames
+                0x00000669       0x27 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)
+ .debug_pubnames
+                0x00000690       0x1c ../DMA_bsp/\libhal_bsp.a(alt_exit.o)
+
+.debug_info     0x00000000     0x888a
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x00000000       0x65 ../DMA_bsp//obj/HAL/src/crt0.o
+ .debug_info    0x00000065      0x20d obj/default/hello_world.o
+ .debug_info    0x00000272      0x6c8 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o)
+ .debug_info    0x0000093a      0x9b6 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+ .debug_info    0x000012f0      0x68e d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o)
+ .debug_info    0x0000197e      0x636 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+ .debug_info    0x00001fb4       0xc2 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .debug_info    0x00002076      0x68c d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o)
+ .debug_info    0x00002702       0x8c d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+ .debug_info    0x0000278e      0x21c d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .debug_info    0x000029aa       0xf3 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .debug_info    0x00002a9d      0x277 ../DMA_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_info    0x00002d14      0x20f ../DMA_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_info    0x00002f23      0x67d ../DMA_bsp/\libhal_bsp.a(alt_write.o)
+ .debug_info    0x000035a0      0x563 ../DMA_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_info    0x00003b03      0x5a3 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .debug_info    0x000040a6      0x2f3 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .debug_info    0x00004399      0x2d0 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .debug_info    0x00004669      0x451 ../DMA_bsp/\libhal_bsp.a(alt_close.o)
+ .debug_info    0x00004aba      0x146 ../DMA_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_info    0x00004c00      0x669 ../DMA_bsp/\libhal_bsp.a(alt_dev.o)
+ .debug_info    0x00005269      0x2a1 ../DMA_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_info    0x0000550a       0xf9 ../DMA_bsp/\libhal_bsp.a(alt_do_ctors.o)
+ .debug_info    0x00005603       0xf8 ../DMA_bsp/\libhal_bsp.a(alt_do_dtors.o)
+ .debug_info    0x000056fb      0x14e ../DMA_bsp/\libhal_bsp.a(alt_errno.o)
+ .debug_info    0x00005849      0x146 ../DMA_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_info    0x0000598f      0x67f ../DMA_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .debug_info    0x0000600e      0x50f ../DMA_bsp/\libhal_bsp.a(alt_open.o)
+ .debug_info    0x0000651d      0x3dc ../DMA_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .debug_info    0x000068f9      0x14d ../DMA_bsp/\libhal_bsp.a(altera_nios2_qsys_irq.o)
+ .debug_info    0x00006a46      0x402 ../DMA_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_info    0x00006e48      0x409 ../DMA_bsp/\libhal_bsp.a(alt_find_file.o)
+ .debug_info    0x00007251      0x44a ../DMA_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .debug_info    0x0000769b      0x186 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+ .debug_info    0x00007821       0x9f d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o)
+ .debug_info    0x000078c0       0xef d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+ .debug_info    0x000079af      0x68f d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__atexit.o)
+ .debug_info    0x0000803e      0x6d5 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)
+ .debug_info    0x00008713      0x177 ../DMA_bsp/\libhal_bsp.a(alt_exit.o)
+
+.debug_abbrev   0x00000000     0x1fc1
+ *(.debug_abbrev)
+ .debug_abbrev  0x00000000       0x12 ../DMA_bsp//obj/HAL/src/crt0.o
+ .debug_abbrev  0x00000012       0x91 obj/default/hello_world.o
+ .debug_abbrev  0x000000a3      0x179 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o)
+ .debug_abbrev  0x0000021c      0x263 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+ .debug_abbrev  0x0000047f      0x179 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o)
+ .debug_abbrev  0x000005f8      0x13f d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+ .debug_abbrev  0x00000737       0x7a d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .debug_abbrev  0x000007b1      0x16c d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o)
+ .debug_abbrev  0x0000091d       0x3b d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+ .debug_abbrev  0x00000958       0xe0 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .debug_abbrev  0x00000a38       0x7b d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .debug_abbrev  0x00000ab3       0x88 ../DMA_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_abbrev  0x00000b3b       0xb7 ../DMA_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_abbrev  0x00000bf2      0x100 ../DMA_bsp/\libhal_bsp.a(alt_write.o)
+ .debug_abbrev  0x00000cf2      0x121 ../DMA_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_abbrev  0x00000e13       0xcb ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .debug_abbrev  0x00000ede       0xb6 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .debug_abbrev  0x00000f94       0xb4 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .debug_abbrev  0x00001048       0xfb ../DMA_bsp/\libhal_bsp.a(alt_close.o)
+ .debug_abbrev  0x00001143       0x3f ../DMA_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_abbrev  0x00001182       0xc7 ../DMA_bsp/\libhal_bsp.a(alt_dev.o)
+ .debug_abbrev  0x00001249       0xf6 ../DMA_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_abbrev  0x0000133f       0x76 ../DMA_bsp/\libhal_bsp.a(alt_do_ctors.o)
+ .debug_abbrev  0x000013b5       0x76 ../DMA_bsp/\libhal_bsp.a(alt_do_dtors.o)
+ .debug_abbrev  0x0000142b       0x5e ../DMA_bsp/\libhal_bsp.a(alt_errno.o)
+ .debug_abbrev  0x00001489       0x3f ../DMA_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_abbrev  0x000014c8       0xf0 ../DMA_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .debug_abbrev  0x000015b8      0x112 ../DMA_bsp/\libhal_bsp.a(alt_open.o)
+ .debug_abbrev  0x000016ca       0xc1 ../DMA_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .debug_abbrev  0x0000178b       0x3f ../DMA_bsp/\libhal_bsp.a(altera_nios2_qsys_irq.o)
+ .debug_abbrev  0x000017ca       0xcf ../DMA_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_abbrev  0x00001899       0xcf ../DMA_bsp/\libhal_bsp.a(alt_find_file.o)
+ .debug_abbrev  0x00001968       0xfb ../DMA_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .debug_abbrev  0x00001a63       0xc6 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+ .debug_abbrev  0x00001b29       0x4e d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o)
+ .debug_abbrev  0x00001b77       0x7c d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+ .debug_abbrev  0x00001bf3      0x196 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__atexit.o)
+ .debug_abbrev  0x00001d89      0x1c6 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)
+ .debug_abbrev  0x00001f4f       0x72 ../DMA_bsp/\libhal_bsp.a(alt_exit.o)
+
+.debug_line     0x00000000     0x59fd
+ *(.debug_line)
+ .debug_line    0x00000000       0x66 ../DMA_bsp//obj/HAL/src/crt0.o
+ .debug_line    0x00000066      0x25b obj/default/hello_world.o
+ .debug_line    0x000002c1      0x2be d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o)
+ .debug_line    0x0000057f      0x666 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+ .debug_line    0x00000be5      0x2a9 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o)
+ .debug_line    0x00000e8e      0x230 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+ .debug_line    0x000010be      0x250 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .debug_line    0x0000130e      0x29d d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o)
+ .debug_line    0x000015ab      0x1e2 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+ .debug_line    0x0000178d      0x24f d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .debug_line    0x000019dc      0x11a d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .debug_line    0x00001af6      0x217 ../DMA_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_line    0x00001d0d      0x2ca ../DMA_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_line    0x00001fd7      0x2c9 ../DMA_bsp/\libhal_bsp.a(alt_write.o)
+ .debug_line    0x000022a0      0x2a6 ../DMA_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_line    0x00002546      0x1d7 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .debug_line    0x0000271d      0x343 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .debug_line    0x00002a60      0x304 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .debug_line    0x00002d64      0x299 ../DMA_bsp/\libhal_bsp.a(alt_close.o)
+ .debug_line    0x00002ffd      0x1b5 ../DMA_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_line    0x000031b2      0x254 ../DMA_bsp/\libhal_bsp.a(alt_dev.o)
+ .debug_line    0x00003406      0x25a ../DMA_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_line    0x00003660       0x83 ../DMA_bsp/\libhal_bsp.a(alt_do_ctors.o)
+ .debug_line    0x000036e3       0x83 ../DMA_bsp/\libhal_bsp.a(alt_do_dtors.o)
+ .debug_line    0x00003766      0x1aa ../DMA_bsp/\libhal_bsp.a(alt_errno.o)
+ .debug_line    0x00003910      0x1b5 ../DMA_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_line    0x00003ac5      0x2b4 ../DMA_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .debug_line    0x00003d79      0x2ff ../DMA_bsp/\libhal_bsp.a(alt_open.o)
+ .debug_line    0x00004078       0xed ../DMA_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .debug_line    0x00004165      0x1ce ../DMA_bsp/\libhal_bsp.a(altera_nios2_qsys_irq.o)
+ .debug_line    0x00004333      0x26b ../DMA_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_line    0x0000459e      0x27c ../DMA_bsp/\libhal_bsp.a(alt_find_file.o)
+ .debug_line    0x0000481a      0x297 ../DMA_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .debug_line    0x00004ab1      0x203 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+ .debug_line    0x00004cb4      0x223 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o)
+ .debug_line    0x00004ed7      0x270 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+ .debug_line    0x00005147      0x350 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__atexit.o)
+ .debug_line    0x00005497      0x360 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)
+ .debug_line    0x000057f7      0x206 ../DMA_bsp/\libhal_bsp.a(alt_exit.o)
+
+.debug_frame    0x00000000      0x7f0
+ *(.debug_frame)
+ .debug_frame   0x00000000       0x48 obj/default/hello_world.o
+ .debug_frame   0x00000048       0x40 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o)
+ .debug_frame   0x00000088       0x64 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+ .debug_frame   0x000000ec       0x30 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o)
+ .debug_frame   0x0000011c       0x20 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .debug_frame   0x0000013c       0x2c d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o)
+ .debug_frame   0x00000168       0x70 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .debug_frame   0x000001d8       0x20 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .debug_frame   0x000001f8       0x48 ../DMA_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_frame   0x00000240       0x2c ../DMA_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_frame   0x0000026c       0x48 ../DMA_bsp/\libhal_bsp.a(alt_write.o)
+ .debug_frame   0x000002b4       0x64 ../DMA_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_frame   0x00000318       0x48 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .debug_frame   0x00000360       0x2c ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .debug_frame   0x0000038c       0x2c ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .debug_frame   0x000003b8       0x48 ../DMA_bsp/\libhal_bsp.a(alt_close.o)
+ .debug_frame   0x00000400       0x2c ../DMA_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_frame   0x0000042c       0x2c ../DMA_bsp/\libhal_bsp.a(alt_dev.o)
+ .debug_frame   0x00000458       0x48 ../DMA_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_frame   0x000004a0       0x2c ../DMA_bsp/\libhal_bsp.a(alt_do_ctors.o)
+ .debug_frame   0x000004cc       0x2c ../DMA_bsp/\libhal_bsp.a(alt_do_dtors.o)
+ .debug_frame   0x000004f8       0x2c ../DMA_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_frame   0x00000524       0x4c ../DMA_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .debug_frame   0x00000570       0x68 ../DMA_bsp/\libhal_bsp.a(alt_open.o)
+ .debug_frame   0x000005d8       0x30 ../DMA_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .debug_frame   0x00000608       0x2c ../DMA_bsp/\libhal_bsp.a(altera_nios2_qsys_irq.o)
+ .debug_frame   0x00000634       0x2c ../DMA_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_frame   0x00000660       0x2c ../DMA_bsp/\libhal_bsp.a(alt_find_file.o)
+ .debug_frame   0x0000068c       0x30 ../DMA_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .debug_frame   0x000006bc       0x20 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+ .debug_frame   0x000006dc       0x2c d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o)
+ .debug_frame   0x00000708       0x20 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+ .debug_frame   0x00000728       0x34 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__atexit.o)
+ .debug_frame   0x0000075c       0x4c d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)
+ .debug_frame   0x000007a8       0x48 ../DMA_bsp/\libhal_bsp.a(alt_exit.o)
+
+.debug_str      0x00000000      0xd2e
+ *(.debug_str)
+ .debug_str     0x00000000       0x12 obj/default/hello_world.o
+ .debug_str     0x00000012      0x406 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o)
+                                0x466 (size before relaxing)
+ .debug_str     0x00000418      0x168 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+                                0x5af (size before relaxing)
+ .debug_str     0x00000580       0x70 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o)
+                                0x46a (size before relaxing)
+ .debug_str     0x000005f0       0xf8 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-impure.o)
+                                0x45d (size before relaxing)
+ .debug_str     0x000006e8       0xe2 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+                                0x184 (size before relaxing)
+ .debug_str     0x000007ca       0x4f d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o)
+                                0x451 (size before relaxing)
+ .debug_str     0x00000819       0x40 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-int_errno.o)
+                                0x177 (size before relaxing)
+ .debug_str     0x00000859      0x10b d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a(lib2-divmod.o)
+                                0x1b4 (size before relaxing)
+ .debug_str     0x00000964       0x37 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a(lib2-mul.o)
+                                0x175 (size before relaxing)
+ .debug_str     0x0000099b       0x12 ../DMA_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_str     0x000009ad       0x12 ../DMA_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_str     0x000009bf       0x12 ../DMA_bsp/\libhal_bsp.a(alt_write.o)
+ .debug_str     0x000009d1       0x12 ../DMA_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_str     0x000009e3       0x12 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .debug_str     0x000009f5       0x12 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .debug_str     0x00000a07       0x12 ../DMA_bsp/\libhal_bsp.a(alt_close.o)
+ .debug_str     0x00000a19       0x12 ../DMA_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_str     0x00000a2b       0x12 ../DMA_bsp/\libhal_bsp.a(alt_dev.o)
+ .debug_str     0x00000a3d       0x12 ../DMA_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_str     0x00000a4f       0x12 ../DMA_bsp/\libhal_bsp.a(alt_errno.o)
+ .debug_str     0x00000a61       0x12 ../DMA_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_str     0x00000a73       0x12 ../DMA_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .debug_str     0x00000a85       0x12 ../DMA_bsp/\libhal_bsp.a(alt_open.o)
+ .debug_str     0x00000a97       0x12 ../DMA_bsp/\libhal_bsp.a(altera_nios2_qsys_irq.o)
+ .debug_str     0x00000aa9       0x12 ../DMA_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_str     0x00000abb       0x12 ../DMA_bsp/\libhal_bsp.a(alt_find_file.o)
+ .debug_str     0x00000acd       0x12 ../DMA_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .debug_str     0x00000adf       0xdb d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+                                0x1e5 (size before relaxing)
+ .debug_str     0x00000bba       0x41 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o)
+                                0x178 (size before relaxing)
+ .debug_str     0x00000bfb       0x45 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+                                0x17e (size before relaxing)
+ .debug_str     0x00000c40       0x54 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__atexit.o)
+                                0x467 (size before relaxing)
+ .debug_str     0x00000c94       0x7e d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)
+                                0x491 (size before relaxing)
+ .debug_str     0x00000d12       0x1c ../DMA_bsp/\libhal_bsp.a(alt_exit.o)
+
+.debug_loc      0x00000000     0x16eb
+ *(.debug_loc)
+ .debug_loc     0x00000000       0x56 obj/default/hello_world.o
+ .debug_loc     0x00000056       0x8d d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-printf.o)
+ .debug_loc     0x000000e3      0x878 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+ .debug_loc     0x0000095b      0x162 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-fvwrite_small_dev.o)
+ .debug_loc     0x00000abd       0x1e d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-strlen.o)
+ .debug_loc     0x00000adb       0x97 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-writer.o)
+ .debug_loc     0x00000b72      0x1d2 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a(lib2-divmod.o)
+ .debug_loc     0x00000d44       0x4f d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/mno-hw-mul\libgcc.a(lib2-mul.o)
+ .debug_loc     0x00000d93       0x56 ../DMA_bsp/\libhal_bsp.a(alt_load.o)
+ .debug_loc     0x00000de9       0x2b ../DMA_bsp/\libhal_bsp.a(alt_main.o)
+ .debug_loc     0x00000e14       0x56 ../DMA_bsp/\libhal_bsp.a(alt_write.o)
+ .debug_loc     0x00000e6a       0x81 ../DMA_bsp/\libhal_bsp.a(alt_sys_init.o)
+ .debug_loc     0x00000eeb       0x56 ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_fd.o)
+ .debug_loc     0x00000f41       0x2b ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_read.o)
+ .debug_loc     0x00000f6c       0x2b ../DMA_bsp/\libhal_bsp.a(altera_avalon_jtag_uart_write.o)
+ .debug_loc     0x00000f97       0x56 ../DMA_bsp/\libhal_bsp.a(alt_close.o)
+ .debug_loc     0x00000fed       0x2b ../DMA_bsp/\libhal_bsp.a(alt_dcache_flush_all.o)
+ .debug_loc     0x00001018       0x2b ../DMA_bsp/\libhal_bsp.a(alt_dev.o)
+ .debug_loc     0x00001043       0x56 ../DMA_bsp/\libhal_bsp.a(alt_dev_llist_insert.o)
+ .debug_loc     0x00001099       0x2b ../DMA_bsp/\libhal_bsp.a(alt_do_ctors.o)
+ .debug_loc     0x000010c4       0x2b ../DMA_bsp/\libhal_bsp.a(alt_do_dtors.o)
+ .debug_loc     0x000010ef       0x2b ../DMA_bsp/\libhal_bsp.a(alt_icache_flush_all.o)
+ .debug_loc     0x0000111a       0x56 ../DMA_bsp/\libhal_bsp.a(alt_io_redirect.o)
+ .debug_loc     0x00001170       0x81 ../DMA_bsp/\libhal_bsp.a(alt_open.o)
+ .debug_loc     0x000011f1       0x2b ../DMA_bsp/\libhal_bsp.a(alt_release_fd.o)
+ .debug_loc     0x0000121c       0x2b ../DMA_bsp/\libhal_bsp.a(altera_nios2_qsys_irq.o)
+ .debug_loc     0x00001247       0x2b ../DMA_bsp/\libhal_bsp.a(alt_find_dev.o)
+ .debug_loc     0x00001272       0x2b ../DMA_bsp/\libhal_bsp.a(alt_find_file.o)
+ .debug_loc     0x0000129d       0x2b ../DMA_bsp/\libhal_bsp.a(alt_get_fd.o)
+ .debug_loc     0x000012c8       0x1e d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-atexit.o)
+ .debug_loc     0x000012e6       0x3d d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-exit.o)
+ .debug_loc     0x00001323       0x70 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-memcmp.o)
+ .debug_loc     0x00001393      0x141 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__atexit.o)
+ .debug_loc     0x000014d4      0x1c1 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)
+ .debug_loc     0x00001695       0x56 ../DMA_bsp/\libhal_bsp.a(alt_exit.o)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_alt_sim_info
+                0x00000000       0x10
+ *(.debug_alt_sim_info)
+ .debug_alt_sim_info
+                0x00000000       0x10 ../DMA_bsp//obj/HAL/src/crt0.o
+                0x00019c40                __alt_data_end = 0x19c40
+                0x00019c40                PROVIDE (__alt_stack_pointer, __alt_data_end)
+                0x000127dc                PROVIDE (__alt_stack_limit, __alt_stack_base)
+                0x000127dc                PROVIDE (__alt_heap_start, end)
+                0x00019c40                PROVIDE (__alt_heap_limit, 0x19c40)
+OUTPUT(DMA.elf elf32-littlenios2)
+
+.debug_ranges   0x00000000      0x178
+ .debug_ranges  0x00000000       0x20 ../DMA_bsp//obj/HAL/src/crt0.o
+ .debug_ranges  0x00000020      0x140 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-vfprintf.o)
+ .debug_ranges  0x00000160       0x18 d:/uit/tklls/nios2eds/bin/gnu/h-i686-mingw32/bin/../lib/gcc/nios2-elf/4.1.2/../../../../nios2-elf/lib/mno-hw-mul\libsmallc.a(lib_a-__call_atexit.o)
